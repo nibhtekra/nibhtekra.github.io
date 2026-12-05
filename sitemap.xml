@@ -1,45 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-       <loc>https://nbcodeblog.github.io/</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>1.0000</priority>
-  </url>
-  <url>
-       <loc>https://nbcodeblog.github.io/html/contents.html</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://nbcodeblog.github.io/about_us.html</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://nbcodeblog.github.io/contact_us.html</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://nbcodeblog.github.io/privacy_policy.html</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://nbcodeblog.github.io/dmca_policy.html</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://nbcodeblog.github.io/terms_of_use.html</loc>
-       <lastmod>2026-08-29T07:50:30+00:00</lastmod>
-       <changefreq>daily</changefreq>
-       <priority>0.8000</priority>
-  </url>
+<url>
+<loc>https://nibhtekra.github.io/</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>1.0000</priority>
+</url>
+<url>
+<loc>https://nibhtekra.github.io/html/contents.html</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://nibhtekra.github.io/about_us.html</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://nibhtekra.github.io/contact_us.html</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://nibhtekra.github.io/privacy_policy.html</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://nibhtekra.github.io/dmca_policy.html</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://nibhtekra.github.io/terms_of_use.html</loc>
+<lastmod>2026-12-05T14:46:39+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
 </urlset>
